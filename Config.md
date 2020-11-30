@@ -1,7 +1,7 @@
 ## [Jump down to clean document](https://github.com/ReflexShow/PassiveMode/wiki/Config#clean-configuration-document)
 | Value | Description |
 | ------------- | ------------- |
-| `version` | `Current version of the plugin (do not modify it)` |
+| `version` | Current version of the plugin (do not modify it) |
 | `enablePlugin` | Toggle between enable/disable plugin |
 | `prefix` | The main prefix will be shown in chat messages |
 | `enableSound` | Toggle between enable/disable sounds |
