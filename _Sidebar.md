@@ -12,7 +12,7 @@
 * [Config.yml](https://github.com/reflexLabs/PassiveMode/wiki/Config)
 * [Database.yml](https://github.com/reflexLabs/PassiveMode/wiki/Database)
 
-Join Our [Discord](https://discord.com/invite/VtHtQhF) For More
+Join Our [Discord](https://discord.com/invite/es9hWUCPKN) For More
 
 
 
