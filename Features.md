@@ -11,12 +11,10 @@ You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and chec
 
 **For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).**
 
-[IMG]
 
 ## Fully Customize
 `config.yml` allows you to change every single message or button to any language you want, and customize the GUI in game.
 
-[IMG]
 
 ## Based Time
 `basedTime` in `config.yml` section allows you to toggle between passive mode type, based on time or not,
@@ -24,5 +22,3 @@ You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and chec
 **Based Time On:** The players have passive time balance, you as admin can give or take from them passive time, and they can transfer passive time between them.
 
 **Based Time Off:** Non of the time features will work, and the players will be able to toggle their passive mode by themselves without worry about time.
-
-[IMG]
