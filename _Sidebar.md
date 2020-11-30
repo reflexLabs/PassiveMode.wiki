@@ -6,6 +6,7 @@
 # Basic
 * [Commands and Permissions](https://github.com/ReflexShow/Banking/wiki/Commands-and-Permissions)
 * [Placeholders](https://github.com/ReflexShow/Banking/wiki/Placeholders)
+* [Perks](https://github.com/reflexLabs/PassiveMode/wiki/Perks)
 
 # Configuration
 * [Config.yml](https://github.com/ReflexShow/Banking/wiki/Config)
