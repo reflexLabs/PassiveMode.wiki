@@ -1,21 +1,25 @@
 > **PassiveMode aims to be the ultimate passive mode solution for any kind of server, join our discord server to suggest new features that we should add in!**
 
-
-
 ## Perks
-An unlimited amount of custom bank GUI inventories means you can create a lot of designed GUI for any purpose! create a huge bank or little ATM GUI menus,
+PassiveMode provides you the ability to perk your players with few kinds of passive mode perks.
+Players can see all available perks in `/PassiveMode Perks` and see what available or unavailable for them,
+You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and check their passive mode balance also,
+**Perks available during [Based Time](https://github.com/reflexLabs/PASSIVEMODE/wiki/Features#based-time).**
 
-To make sure your bank will look unique and well self-customized, the system offers you the ability to create any size of inventory in any variation, also a few button types (such deposit, withdraw, custom actions, transfer, balance, and back) that you can insert into your menu easily by configuring it following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Bank-Inventory).
-
+For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).
 [IMG]
 
 ## Fully Customize
-Custom 3D models can be added to your server easily, by configuring it following [this example](https://github.com/reflexLabs/Banking/wiki/Create-A-New-Machine), Also you can [create new models on your own](https://github.com/reflexLabs/Banking/wiki/Create-New-Custom-Machine-Model).
+In `config.yml` you can change all messages to any language you want!
+In addition to this, you can customize the GUI and its buttons.
 
 [IMG]
 
 ## Based Time
-`/Bank Admin` will lead you to the management GUI, there you can get creation and destruction wands, enter account overview mode to check any bank account of any player in your server, future updates will bring the ability to modify the `config.yml`, `inventories.yml` and `machines.yml` through the management GUI!
+`basedTime` in `config.yml` section allows you to toggle between passive mode based on time or not, that means that if you toggled
+the `basedTime` true (as default), the players will have passive time balance, you as admin can give or take from them passive time,
+and they can transfer passive time between them.
+If `basedTime` is off, non of the time features will work, and the players will be able to toggle their passive mode themselves.
 
 [IMG]
 
