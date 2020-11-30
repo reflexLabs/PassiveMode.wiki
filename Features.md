@@ -9,7 +9,8 @@ You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and chec
 
 **Perks available during [Based Time](https://github.com/reflexLabs/PASSIVEMODE/wiki/Features#based-time).**
 
-For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).
+**For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).**
+
 [IMG]
 
 ## Fully Customize
