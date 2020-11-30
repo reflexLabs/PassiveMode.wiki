@@ -5,6 +5,8 @@
 | `enablePlugin` | Toggle between enable/disable plugin |
 | `prefix` | The main prefix will be shown in chat messages |
 | `enableSound` | Toggle between enable/disable sounds |
+| `toggleByDefault` | Set passive mode to player on first join by default |
+| `toggleOnJoin` | Automatic toggle passive mode on join **(on: toggle on, off: toggle off, none: Not affect, load the last status recorded)**
 | `toggleSound` | Toggle passive mode sound from [Sound](https://helpch.at/docs/1.14/org/bukkit/Sound.html) |
 | `firstJoinTimeSound` | First join time sound from [Sound](https://helpch.at/docs/1.14/org/bukkit/Sound.html) |
 | `showInfoAboutPlugin` | Toggle between enable/disable showing information about the resource ingame ♥ |
@@ -43,6 +45,8 @@ passivemode:
     enablePlugin: true
     prefix: '&7&lPassiveMode »'
     enableSound: true
+    toggleByDefault: true
+    toggleOnJoin: none
     toggleSound: UI_BUTTON_CLICK
     firstJoinTimeSound: ENTITY_PLAYER_LEVELUP
     showInfoAboutPlugin: true
