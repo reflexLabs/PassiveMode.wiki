@@ -1,4 +1,4 @@
-## Players Database [Jump down to clean document](https://github.com/ReflexShow/Banking/wiki/Database#clean-database-document)
+## Players Database [Jump down to clean document](https://github.com/reflexLabs/Banking/wiki/Database#clean-database-document)
 | Value | Description |
 | ------------- | ------------- |
 | `UUID` | **Player's Unique ID** |
