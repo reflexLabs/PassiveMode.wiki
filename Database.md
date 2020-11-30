@@ -3,7 +3,7 @@
 | ------------- | ------------- |
 | `UUID` | **Player's Unique ID** |
 | `name` | **Player's nickname** |
-| `balance` | **Player's passive time balance** |
+| `balance` | **Player's passive time balance (seconds)** |
 | `status` | **Player's passive mode status** |
 | `perks` | **Player's passive perks section, [more info about it here](https://github.com/reflexLabs/PassiveMode/wiki/Perks) ** |
 
