@@ -1,6 +1,6 @@
 PassiveMode allows your players to enjoy of few kinds of perks which will be applied to them while being in passive mode,
 
-Prevent taking damage from falling, lava, cactus, fire, projectiles, and players,
+Prevent taking damage from falling, lava, cactus, fire, projectiles, and players, or whatever you will specify from [this damage causes page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html)
 
 Also, prevent or allow to talk in chat, or use any command / specific commands.
 
