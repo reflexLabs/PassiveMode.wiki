@@ -14,7 +14,26 @@
 | `basedTime.enable` | Enable/disable basedTime feature |
 | `basedTime.firstJoinTime` | Player who joined for the first time will get the specified amount of passive time |
 
-> To get information about perks section, [please check out this page.](https://github.com/reflexLabs/PassiveMode/wiki/Perks)
+# Perks Section
+| Value | Description |
+| ------------- | ------------- |
+| `title` | Represent the Perks GUI menu title |
+| `slots` | Represent the slots in Perks GUI menu |
+| `fillEmptySlots` | Fill the empty slots in the GUI or not |
+| `fillMaterial` | Whatever material would you like to fill with |
+| `fillMaterialID` | Material ID |
+| `exitTitle` | Represent the exit button title |
+| `exitSlot` | Represent the exit button slot on GUI |
+| `exitMaterial` | Whatever material would you like to use as an exit button |
+| `exitMaterialID` | Material ID |
+| `doesHavePerk` | Status lore in Perks GUI (Player does have the perk) |
+| `doesHavePerkMaterial` | Whatever material would you like to illustrate with |
+| `doesHavePerkMaterialID` | Material ID |
+| `doesntHavePerk` | Status lore in Perks GUI (Player doesn't have the perk) |
+| `doesntHavePerkMaterial` | Whatever material would you like to illustrate with |
+| `doesntHavePerkMaterialID` | Material ID |
+
+> To get information about the perks section, [please check out this page.](https://github.com/reflexLabs/PassiveMode/wiki/Perks)
 
 ## Clean Configuration Document
 ```
@@ -67,7 +86,6 @@ passivemode:
     firstJoinTimeMessage: '&aYou joined for the &a&lfirst time, &aYou received &a&l{time}&a
       minutes!'
   perks:
-    enabled: true
     title: '&5&lPerks'
     slots: 9
     fillEmptySlots: true
