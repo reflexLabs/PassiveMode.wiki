@@ -101,7 +101,7 @@ passivemode:
     doesntHavePerk: '&c&lUnavailable'
     doesntHavePerkMaterial: Barrier
     doesntHavePerkMaterialID: 0
-    perks:
+  perks:
       TakingDamage:
         name: '&6&lTaking Damage By Any Cause'
         description:
