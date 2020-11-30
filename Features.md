@@ -1,13 +1,13 @@
 > **PassiveMode aims to be the ultimate passive mode solution for any kind of server, join our discord server to suggest new features that we should add in!**
 
 ## Perks
-PassiveMode provides you the ability to perk your players with few kinds of passive mode perks.
+> **Perks available during [Based Time](https://github.com/reflexLabs/PASSIVEMODE/wiki/Features#based-time).**
+
+**PassiveMode** provides you the ability to perk your players with few kinds of passive mode perks.
 
 Players can see all available perks in `/PassiveMode Perks` and see what available or unavailable for them,
 
 You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and check their passive mode balance also,
-
-**Perks available during [Based Time](https://github.com/reflexLabs/PASSIVEMODE/wiki/Features#based-time).**
 
 **For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).**
 
