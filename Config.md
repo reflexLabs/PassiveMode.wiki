@@ -85,22 +85,6 @@ passivemode:
     balanceTimeMessage: '&2&l{time}'
     firstJoinTimeMessage: '&aYou joined for the &a&lfirst time, &aYou received &a&l{time}&a
       minutes!'
-  perks:
-    title: '&5&lPerks'
-    slots: 9
-    fillEmptySlots: true
-    fillMaterial: BLACK_STAINED_GLASS_PANE
-    fillMaterialID: 0
-    exitTitle: '&c&lExit'
-    exitSlot: 8
-    exitMaterial: Iron_Door
-    exitMaterialID: 0
-    doesHavePerk: '&a&lAvailable'
-    doesHavePerkMaterial: Sunflower
-    doesHavePerkMaterialID: 0
-    doesntHavePerk: '&c&lUnavailable'
-    doesntHavePerkMaterial: Barrier
-    doesntHavePerkMaterialID: 0
     perks:
       TakingDamage:
         name: '&6&lTaking Damage By Any Cause'
@@ -110,10 +94,6 @@ passivemode:
         - ' '
         - '{attributes}'
         byDefault: false
-        buyable: false
-        price: 0.0
-        actionID: 1
-        permission: none
         attribute:
         - ENTITY_ATTACK
         - ENTITY_EXPLOSION
@@ -123,42 +103,22 @@ passivemode:
         - LAVA
         - PROJECTILE
         - POISON
-        material: BARRIER
-        materialID: 0
       TakingDamageByPlayer:
         name: '&c&lTaking Damage By Any Player'
         description:
         - '&7Will prevent any'
         - '&7player damage cause.'
         byDefault: true
-        buyable: false
-        price: 0.0
-        actionID: 2
-        permission: none
-        material: BARRIER
-        materialID: 0
       ExecuteChatMessage:
         name: '&3&lExecute Chat Messages'
         description:
         - '&7Will allow you to'
         - '&7use in passive mode chat.'
         byDefault: true
-        buyable: false
-        price: 0.0
-        actionID: 3
-        permission: none
-        material: BARRIER
-        materialID: 0
       ExecuteAnyCommand:
         name: '&e&lExecute Any Command'
         description:
         - '&7Will allow you to execute'
         - '&7any command in passive mode.'
         byDefault: false
-        buyable: false
-        price: 0.0
-        actionID: 4
-        permission: none
-        material: BARRIER
-        materialID: 0
 ```
