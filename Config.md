@@ -82,6 +82,7 @@ passivemode:
     transferMessage: '&5&l{sender}->{receiver} &6&l{time}'
     tookTimeMessage: '&6&l-{time}'
     gaveTimeMessage: '&a&l+{time}'
+    balanceTimeMessage: '&a&l+{time}'
     firstJoinTimeMessage: '&aYou joined for the &a&lfirst time, &aYou received &a&l{time}&a
       minutes!'
     perks:
