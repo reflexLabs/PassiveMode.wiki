@@ -19,6 +19,6 @@
 # Misc
 | Permission | Description |
 | ------------- | ------------- |
-|  | `passivemode.*` | **Unlocks all permissions above (except reload)** |
+| `passivemode.*` | **Unlocks all permissions above (except reload)** |
 | `passivemode.toggle.bypass` | **Allows player to toggle passive mode without cooldown between** |
 
