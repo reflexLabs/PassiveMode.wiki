@@ -5,7 +5,7 @@
 | `name` | **Player's nickname** |
 | `balance` | **Player's passive time balance (seconds)** |
 | `status` | **Player's passive mode status** |
-| `perks` | **Player's passive perks section, [more info about it here](https://github.com/reflexLabs/PassiveMode/wiki/Perks) ** |
+| `perks` | **Player's passive perks section, [more info about it here](https://github.com/reflexLabs/PassiveMode/wiki/Perks)** |
 
 ## Clean Database Document
 
