@@ -1,4 +1,4 @@
-## [Jump down to clean document](https://github.com/ReflexShow/PassiveMode/wiki/Config#clean-configuration-document)
+## [Jump down to clean document](https://github.com/reflexLabs/PassiveMode/wiki/Config#clean-configuration-document)
 | Value | Description |
 | ------------- | ------------- |
 | `version` | Current version of the plugin (do not modify it) |
