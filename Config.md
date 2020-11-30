@@ -79,7 +79,7 @@ passivemode:
     noTimeMessage: '&c&lSorry! &cYou ran out of time!'
     passiveStatementMessage: '&c&lSorry! &cYou {statement} in passive mode!'
     selfTransfer: '&c&lSorry! &cYou can''t transfer Time to yourself.'
-    transferMessage: '&a&l{sender} &7&l-> &e&l{receiver} &6&l{time}s'
+    transferMessage: '&a&l{sender} &7&l» &e&l{receiver} &6&l{time}s'
     tookTimeMessage: '&6&l-{time}s'
     gaveTimeMessage: '&a&l+{time}s'
     balanceTimeMessage: '&a&l+{time}s'
