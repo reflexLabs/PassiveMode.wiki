@@ -79,10 +79,10 @@ passivemode:
     noTimeMessage: '&c&lSorry! &cYou ran out of time!'
     passiveStatementMessage: '&c&lSorry! &cYou {statement} in passive mode!'
     selfTransfer: '&c&lSorry! &cYou can''t transfer Time to yourself.'
-    transferMessage: '&5&l{sender}->{receiver} &6&l{time}'
-    tookTimeMessage: '&6&l-{time}'
-    gaveTimeMessage: '&a&l+{time}'
-    balanceTimeMessage: '&a&l+{time}'
+    transferMessage: '&5&l{sender}->{receiver} &6&l{time}s'
+    tookTimeMessage: '&6&l-{time}s'
+    gaveTimeMessage: '&a&l+{time}s'
+    balanceTimeMessage: '&a&l+{time}s'
     firstJoinTimeMessage: '&aYou joined for the &a&lfirst time, &aYou received &a&l{time}&a
       minutes!'
     perks:
