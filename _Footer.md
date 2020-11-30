@@ -1,0 +1,1 @@
+> Join Our [Discord](https://discord.com/invite/VtHtQhF) server for questions, suggestions, and bug reports.
