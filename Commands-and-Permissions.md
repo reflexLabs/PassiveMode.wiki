@@ -10,7 +10,7 @@
 | `/PassiveMode Take [player] [time]` | `passivemode.take` | **Take time from any player** |
 | `/PassiveMode Set [player] [time]` | `passivemode.set` | **Set time of any player** |
 | `/PassiveMode Reset [player]` | `passivemode.reset` | **Reset passive time balance of any player** |
-| `/PassiveMode Perks` | `passivemode.perks` | **Opens own perks GUI (More info about perks in [this section](https://github.com/reflexLabs/passivemode/wiki/Features#perks)** |
+| `/PassiveMode Perks` | `passivemode.perks` | **Opens own perks GUI (More info about perks in [this section])(https://github.com/reflexLabs/passivemode/wiki/Features#perks)** |
 | `/PassiveMode Perks give/add [player] [perk]` | `passivemode.perks.give` | **Give perk to any player** |
 | `/PassiveMode Perks take/remove [player] [perk]` | `passivemode.perks.take` | **Take perk from any player** |
 | `/PassiveMode Perks check [player]` | `passivemode.perks.check` | **Opens any player perks GUI** |
