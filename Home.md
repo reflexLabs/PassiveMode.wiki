@@ -13,4 +13,6 @@ Welcome to the PassiveMode wiki and thank you for using it!
 * System data file, [Config.yml](https://github.com/ReflexShow/PassiveMode/wiki/Config)
 * Players database file, [Database.yml](https://github.com/ReflexShow/PassiveMode/wiki/Database)
 
+***
+
 **We are looking forward to improving the plugin's performance and add more features,**
