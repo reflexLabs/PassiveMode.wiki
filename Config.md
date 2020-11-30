@@ -86,6 +86,22 @@ passivemode:
     firstJoinTimeMessage: '&aYou joined for the &a&lfirst time, &aYou received &a&l{time}&a
       minutes!'
     perks:
+    title: '&5&lPerks'
+    slots: 9
+    fillEmptySlots: true
+    fillMaterial: BLACK_STAINED_GLASS_PANE
+    fillMaterialID: 0
+    exitTitle: '&c&lExit'
+    exitSlot: 8
+    exitMaterial: Iron_Door
+    exitMaterialID: 0
+    doesHavePerk: '&a&lAvailable'
+    doesHavePerkMaterial: Sunflower
+    doesHavePerkMaterialID: 0
+    doesntHavePerk: '&c&lUnavailable'
+    doesntHavePerkMaterial: Barrier
+    doesntHavePerkMaterialID: 0
+    perks:
       TakingDamage:
         name: '&6&lTaking Damage By Any Cause'
         description:
