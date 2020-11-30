@@ -1,4 +1,3 @@
-### Perks System
 PassiveMode allows your players to enjoy of few kinds of perks which will be applied to them while being in passive mode,
 
 Prevent taking damage from falling, lava, cactus, fire, projectiles, and players,
