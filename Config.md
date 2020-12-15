@@ -61,7 +61,6 @@ passivemode:
     toggledMessage: '{status}'
     formatStatusOn: '&a&lENABLED'
     formatStatusOff: '&c&lDISABLED'
-    formatStatusUnlimited: '&6&lUNLIMITED'
     unknownCommand: '&cUnknown command, use &7/psmd help'
     toggleCooldownMessage: '&c&lSorry!&c You can toggle back again in &f&l{seconds}s'
     notAvailable: '&c&lSorry!&c This option aren''t available currently.'
@@ -74,9 +73,6 @@ passivemode:
     resetTimeMessage: '&6You reset &f&l{player} &6time balance successfully!'
     setTimeMessage: '&6You set &f&l{player} &6balance to &2&l{time} &6successfully!'
     basedTimeMessage: '&c&lSorry! &7&lPassiveMode &ccurrently not based on time.'
-    givePerkMessage: '&aYou gave &f&l{player} &athe perk &7&l{perk} &asuccessfully!'
-    takePerkMessage: '&6You took from &f&l{player} &6the perk &7&l{perk} &6successfully!'
-    resetPerkMessage: '&7You reset &f&l{player} &7perks to default successfully!'
     noSuchPerk: '&c&lSorry! &cNo such available perk.'
     playerDoesHavePerk: '&c&lSorry! &cThat player does have this perk already.'
     playerDoesntHavePerk: '&c&lSorry! &cThat player doesn''t have this perk.'
@@ -113,7 +109,6 @@ passivemode:
         - '&7following damage causes:'
         - ' '
         - '{attributes}'
-        byDefault: false
         attribute:
         - ENTITY_ATTACK
         - ENTITY_EXPLOSION
@@ -128,17 +123,14 @@ passivemode:
         description:
         - '&7Will prevent any'
         - '&7player damage cause.'
-        byDefault: true
       ExecuteChatMessage:
         name: '&3&lExecute Chat Messages'
         description:
         - '&7Will allow you to'
         - '&7use in passive mode chat.'
-        byDefault: true
       ExecuteAnyCommand:
         name: '&e&lExecute Any Command'
         description:
         - '&7Will allow you to execute'
         - '&7any command in passive mode.'
-        byDefault: false
 ```
