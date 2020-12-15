@@ -7,17 +7,17 @@ Also, prevent or allow to talk in chat, or use any command / specific commands.
 If you have more ideas for perks, share your thoughts with us! 👍 
 
 # Perks
-| perkID | Description |
+| perkID | Permission | Description |
 | ------------- | ------------- |
-| `TakingDamage` | **Will prevent the list you specified in perk's attribute list in `config.yml`** |
-| `TakingDamageByPlayer` | **Will prevent any player damage cause** |
-| `ExecuteChatMessage` | **Will allow the player to talk in chat while being passive** |
-| `ExecuteAnyCommand` | **Will allow the player execute any command in chat while being passive (This perk bypass the `disallowedCommands` list in `config.yml`** |
+| `Unlock All` | passivemode.perk.* | **Will unlock all perks** |
+| `TakingDamage` | passivemode.perk.takingdamage | **Will prevent the list you specified in perk's attribute list in `config.yml`** |
+| `TakingDamageByPlayer` | passivemode.perk.takingdamagebyplayer  | **Will prevent any player damage cause** |
+| `ExecuteChatMessage` | passivemode.perk.executechatmessage | **Will allow the player to talk in chat while being passive** |
+| `ExecuteAnyCommand` | passivemode.perk.executeanycommand | **Will allow the player execute any command in chat while being passive (This perk bypass the `disallowedCommands` list in `config.yml`** |
 
 # Perk Section
 | Value | Description |
 | ------------- | ------------- |
 | `name` | Represent perk's display name |
 | `description` | Perk's description will be shown in the Perks GUI menu (`/PassiveMode Perks`) |
-| `byDefault` | Set whatever new players will get the perk by default |
 | `attribute` | **Currently used only for `TakingDamage` perk:** choose damage causes from [this damage causes page](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/entity/EntityDamageEvent.DamageCause.html) |
