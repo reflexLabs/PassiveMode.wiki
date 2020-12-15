@@ -7,7 +7,10 @@
 
 Players can see all available perks in `/PassiveMode Perks` and see what available or unavailable for them,
 
-You can reward them by `/PassiveMode Perks give/take [player] [perkID]` and check their passive mode balance also,
+You can reward them by giving them specific permission or assign permission per group.
+
+To check the perks list, or check any player perks available, you can use `/PassiveMode Perks List/Check [player]`
+
 
 **For more info about Perks, [check out this page](https://github.com/reflexLabs/PassiveMode/wiki/Perks).**
 
