@@ -13,7 +13,7 @@ If you have more ideas for perks, share your thoughts with us! 👍
 | `TakingDamage` | `passivemode.perk.takingdamage` | **Will prevent the list you specified in perk's attribute list in `config.yml`** |
 | `TakingDamageByPlayer` | `passivemode.perk.takingdamagebyplayer`  | **Will prevent any player damage cause** |
 | `ExecuteChatMessage` | `passivemode.perk.executechatmessage` | **Will allow the player to talk in chat while being passive** |
-| `ExecuteAnyCommand` | `passivemode.perk.executeanycommand` | **Will allow the player execute any command in chat while being passive (This perk bypass the `disallowedCommands` list in `config.yml`** |
+| `ExecuteAnyCommand` | `passivemode.perk.executeanycommand` | **Will allow the player execute any command in chat while being passive (This perk bypass the `disallowedCommands` list in `config.yml`)** |
 
 # Perk Section
 | Value | Description |
