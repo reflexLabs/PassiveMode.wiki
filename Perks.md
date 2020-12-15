@@ -8,7 +8,7 @@ If you have more ideas for perks, share your thoughts with us! 👍
 
 # Perks
 | perkID | Permission | Description |
-| ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | `Unlock All` | passivemode.perk.* | **Will unlock all perks** |
 | `TakingDamage` | passivemode.perk.takingdamage | **Will prevent the list you specified in perk's attribute list in `config.yml`** |
 | `TakingDamageByPlayer` | passivemode.perk.takingdamagebyplayer  | **Will prevent any player damage cause** |
