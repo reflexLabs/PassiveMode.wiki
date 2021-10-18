@@ -4,6 +4,7 @@ There's no maven repo so you need to add library jar manually to your project,
 Add this to your main class:
 ```
    private PsmdAPI api;
+
    public PsmdAPI getAPI() {
 	return this.api;
    }
@@ -14,6 +15,7 @@ and then you can access it from anywhere like:
 Available methods:
 ```
 /* Force means switch player's passive mode state to the boolean specified (skip toggle) */
+
 	public Boolean togglePassiveMode(Player player, Boolean force) {
 		return pe.togglePassiveMode(player, force);
 	}
@@ -55,10 +57,10 @@ Available methods:
 	}
 
 	public Account getPlayerAccount(Player player) {
-      return pe.getPlayerAccount(player);
+           return pe.getPlayerAccount(player);
    	}
 
 	public int getPlayerBalance(Player player) {
-      return pe.getPlayerBalance(player);
+           return pe.getPlayerBalance(player);
 	}
 ```
