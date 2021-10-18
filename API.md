@@ -2,12 +2,12 @@
 There's no maven repo so you need to add library jar manually to your project,
 
 Add this to your main class:
-`
+```
    private PsmdAPI api;
    public PsmdAPI getAPI() {
 	return this.api;
    }
-`
+```
 and then you can access it from anywhere like:
 `YourPlugin.getInstance().getAPI()`
 
